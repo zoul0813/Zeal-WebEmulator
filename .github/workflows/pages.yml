@@ -1,0 +1,13 @@
+name: Publish Web Emulator
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  select-branch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Select the emulator branch
+        run: echo 'Choose feature/native-wasm under "Use workflow from" to publish the WASM emulator.' >> "$GITHUB_STEP_SUMMARY"
